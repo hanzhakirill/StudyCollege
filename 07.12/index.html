@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrangeFarm Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <!-- Сайдбар -->
+  <aside class="sidebar">
+    <div>
+      <div class="logo">🍊 <b>OrangeFarm</b></div>
+      <input type="text" class="search" placeholder="Search">
+
+      <nav class="menu">
+        <a href="#" class="active">⊞ Dashboard</a>
+        <a href="#">👤 Customers</a>
+        <a href="#">📊 All reports</a>
+        <a href="#">🌐 Geography</a>
+        <a href="#">💬 Conversations</a>
+        <a href="#">💼 Deals</a>
+        <a href="#">📤 Export</a>
+      </nav>
+    </div>
+
+    <div>
+      <div class="user">
+        <div class="avatar">GX</div>
+        <div>
+          <b>Gustavo Xavier</b>
+          <span class="badge">Admin</span>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#">⚙ Settings</a>
+        <a href="#" class="logout">↪ Log out</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Контент -->
+  <main class="main">
+    
+    <!-- Верхний ряд -->
+    <div class="row-3">
+      <div class="card">
+        <h3>Revenues</h3>
+        <div class="big">15% <span class="green">↗</span></div>
+        <p class="muted">Increase compared to last week</p>
+        <a href="#" class="link">Revenues report →</a>
+      </div>
+
+      <div class="card">
+        <h3>Lost deals</h3>
+        <div class="big">4%</div>
+        <p class="muted">You closed 96 out of 100 deals</p>
+        <a href="#" class="link">All deals →</a>
+      </div>
+
+      <div class="card center">
+        <h3>Quarter goal</h3>
+        <div class="gauge"><span>84%</span></div>
+        <a href="#" class="link">All goals →</a>
+      </div>
+    </div>
+
+    <!-- Средний ряд -->
+    <div class="row-2">
+      <div class="card">
+        <div class="flex-between">
+          <h3>Customers</h3>
+          <span class="muted">Sort by <b>Newest ⌄</b></span>
+        </div>
+
+        <div class="list">
+          <div class="item">
+            <div class="avatar">CF</div>
+            <div><b>Chris Friedkly</b><br><small class="muted">Supermarket Villanova</small></div>
+          </div>
+          <div class="item active">
+            <div class="avatar">MJ</div>
+            <div class="grow"><b>Maggie Johnson</b><br><small class="muted">Oasis Organic Inc.</small></div>
+            <span class="muted">💬 ☆ ✎ ⋮</span>
+          </div>
+          <div class="item">
+            <div class="avatar">GH</div>
+            <div><b>Gael Harry</b><br><small class="muted">New York Finest Fruits</small></div>
+          </div>
+          <div class="item">
+            <div class="avatar">JS</div>
+            <div><b>Jenna Sullivan</b><br><small class="muted">Walmart</small></div>
+          </div>
+        </div>
+        <a href="#" class="link">All customers →</a>
+      </div>
+
+      <div class="col">
+        <!-- График -->
+        <div class="card">
+          <div class="flex-between">
+            <h3>Growth</h3>
+            <span class="muted">Yearly ⌄</span>
+          </div>
+          <svg viewBox="0 0 400 110" class="chart">
+            <polygon points="0,85 55,75 115,40 170,35 230,85 285,55 340,35 400,10 400,110 0,110" fill="#34a853" fill-opacity="0.18"/>
+            <polyline points="0,85 55,75 115,40 170,35 230,85 285,55 340,35 400,10" fill="none" stroke="#34a853" stroke-width="2" stroke-dasharray="4"/>
+          </svg>
+          <div class="years">
+            <span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span>
+          </div>
+        </div>
+
+        <!-- Мини-карточки -->
+        <div class="row-3">
+          <div class="card sm">
+            <span class="muted">Top month</span>
+            <div class="gold-title">November<br><small>2019</small></div>
+          </div>
+          <div class="card sm">
+            <span class="muted">Top year</span>
+            <div><b class="gold-title">2023</b><br><small class="muted">96K sold so far</small></div>
+          </div>
+          <div class="card sm">
+            <span class="muted">Top buyer</span>
+            <div>
+              <div class="avatar sm">MJ</div>
+              <b style="font-size:11px">Maggie Johnson</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Нижний ряд -->
+    <div class="row-bottom">
+      <div class="card">
+        <h3>Chats</h3>
+        <p class="muted">2 unread messages</p>
+        <div class="chats">
+          <div class="chat-box active"><div class="avatar">MJ</div></div>
+          <div class="chat-box active"><div class="avatar">CF</div></div>
+          <div class="chat-box"><div class="avatar">GH</div></div>
+          <div class="chat-box"><div class="avatar">JS</div></div>
+        </div>
+        <a href="#" class="link">All messages →</a>
+      </div>
+
+      <div class="card">
+        <h3>Top states</h3>
+        <div class="bars">
+          <div class="bar" style="width:100%"><span>NY</span><span>120K</span></div>
+          <div class="bar" style="width:82%"><span>MA</span><span>80K</span></div>
+          <div class="bar" style="width:72%"><span>NH</span><span>70K</span></div>
+          <div class="bar" style="width:60%"><span>OR</span><span>50K</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>New deals</h3>
+        <div class="tags">
+          <span>+ Fruit2Go</span>
+          <span>+ Marshall's MKT</span>
+          <span>+ CCNT</span>
+          <span>+ Joana Mini-market</span>
+          <span>+ Little Brazil Vegan</span>
+          <span>+ Target</span>
+          <span>+ Organic Place</span>
+          <span>+ Morello's</span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+</body>
+</html>
